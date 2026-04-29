@@ -1,0 +1,25 @@
+Name: bazaid
+Age: 18
+CGPA: 3.5
+DOB: 
+POB: 
+Name: ali
+Age: 17
+CGPA: 3.2
+DOB: 
+POB: 
+Name: ahmed
+Age: 15
+CGPA: 3.9
+DOB: 
+POB: 
+Name: bazaid
+Age: 19
+CGPA: 4
+DOB: 
+POB: 
+Name: ayam
+Age: 20
+CGPA: 3.3
+DOB: 
+POB: 
